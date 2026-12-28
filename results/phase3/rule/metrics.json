@@ -1,0 +1,104 @@
+{
+  "reference_policy": "rule",
+  "best_params": {
+    "max_depth": 8,
+    "min_samples_leaf": 500
+  },
+  "cv_neg_log_loss": -0.15916418562052295,
+  "train": {
+    "n_samples": 433829,
+    "positive_rate": 0.2349151393751916,
+    "roc_auc": 0.9723337570296828,
+    "brier": 0.046756235308201194,
+    "log_loss": 0.15424932117311918,
+    "accuracy@0.5": 0.934817635519986,
+    "precision@0.5": 0.9557805865385806,
+    "recall@0.5": 0.757577541628644,
+    "brier_constant_prevalence": 0.17973001666752592,
+    "roc_auc_slack_heuristic": 0.8587144351979075,
+    "accuracy_slack_rule(slack<0 => miss)": 0.9322244478815386,
+    "savable_subset": {
+      "n_samples": 360959,
+      "positive_rate": 0.0809593333314864,
+      "roc_auc_tree": 0.9040155251498287,
+      "roc_auc_slack_heuristic": 0.5076353825113353,
+      "brier_tree": 0.055776729873000336,
+      "brier_constant_prevalence": 0.07440491967800768
+    },
+    "per_class_roc_auc": {
+      "0.0": 0.9614660089617442,
+      "1.0": 0.984803538905738,
+      "2.0": 0.9928584770913657
+    },
+    "per_load_roc_auc": {
+      "0.3": 0.9710080816014033,
+      "0.5": 0.9672099598064067,
+      "0.7": 0.9698133255437001,
+      "0.9": 0.9635826627732464
+    }
+  },
+  "validation": {
+    "n_samples": 39965,
+    "positive_rate": 0.21213561866633304,
+    "roc_auc": 0.9724590409565748,
+    "brier": 0.04281080212953963,
+    "log_loss": 0.14435545707780817,
+    "accuracy@0.5": 0.9416739647191292,
+    "precision@0.5": 0.9515204936095196,
+    "recall@0.5": 0.7639773531493277,
+    "brier_constant_prevalence": 0.16713409795938516,
+    "roc_auc_slack_heuristic": 0.8601776610264189,
+    "accuracy_slack_rule(slack<0 => miss)": 0.9411234830476667,
+    "savable_subset": {
+      "n_samples": 33798,
+      "positive_rate": 0.06899816557192734,
+      "roc_auc_tree": 0.9004896202048355,
+      "roc_auc_slack_heuristic": 0.49209702672349986,
+      "brier_tree": 0.050100811787151256,
+      "brier_constant_prevalence": 0.06423741871963623
+    },
+    "per_class_roc_auc": {
+      "0.0": 0.9586691418154345,
+      "1.0": 0.9842157573888968,
+      "2.0": 0.9936807479853793
+    },
+    "per_load_roc_auc": {
+      "0.3": 0.9740277239607157,
+      "0.5": 0.9797263482882175,
+      "0.7": 0.9655029126124247,
+      "0.9": 0.9661151832529494
+    }
+  },
+  "tree_depth": 8,
+  "tree_leaves": 91,
+  "features": [
+    "criticality",
+    "payload_bytes",
+    "remaining_s",
+    "wait_s",
+    "est_tx_s",
+    "est_slack_s",
+    "queue_len",
+    "backlog_bytes",
+    "competing_bytes",
+    "est_drain_s",
+    "est_capacity_mbps",
+    "recent_arrival_kbytes"
+  ],
+  "train_seeds": [
+    1000,
+    1099
+  ],
+  "val_seeds": [
+    1500,
+    1509
+  ],
+  "loads": [
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "sklearn_version": "1.10.0",
+  "seconds": 63.3
+}

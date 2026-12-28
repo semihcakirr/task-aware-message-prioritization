@@ -1,0 +1,57 @@
+{
+  "params": {
+    "urgency_scale_s": 1.0,
+    "w_aging": 0.1,
+    "w_crit": 2.0,
+    "w_urg": 1.0
+  },
+  "objective": 0.08060946375536648,
+  "objective_weights": {
+    "miss_rate_high": 0.5,
+    "miss_rate_medium": 0.3,
+    "miss_rate_low": 0.2
+  },
+  "tuned_on": "VAL_SEEDS",
+  "seeds": [
+    1500,
+    1501,
+    1502,
+    1503,
+    1504,
+    1505,
+    1506,
+    1507,
+    1508,
+    1509
+  ],
+  "loads": [
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "grid": {
+    "w_crit": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "w_urg": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "w_aging": [
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "urgency_scale_s": [
+      0.5,
+      1.0
+    ]
+  }
+}

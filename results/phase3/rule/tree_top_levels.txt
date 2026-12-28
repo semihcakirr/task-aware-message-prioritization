@@ -1,0 +1,34 @@
+|--- est_slack_s <= 0.00
+|   |--- remaining_s <= 1.06
+|   |   |--- remaining_s <= 0.02
+|   |   |   |--- class: 1
+|   |   |--- remaining_s >  0.02
+|   |   |   |--- est_slack_s <= -0.09
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- est_slack_s >  -0.09
+|   |   |   |   |--- class: 1
+|   |--- remaining_s >  1.06
+|   |   |--- class: 1
+|--- est_slack_s >  0.00
+|   |--- competing_bytes <= 5047331.50
+|   |   |--- est_drain_s <= 5.71
+|   |   |   |--- est_drain_s <= 3.11
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_drain_s >  3.11
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- est_drain_s >  5.71
+|   |   |   |--- competing_bytes <= 187172.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- competing_bytes >  187172.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |--- competing_bytes >  5047331.50
+|   |   |--- backlog_bytes <= 8021798.00
+|   |   |   |--- est_drain_s <= 8.49
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_drain_s >  8.49
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- backlog_bytes >  8021798.00
+|   |   |   |--- est_drain_s <= 21.96
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_drain_s >  21.96
+|   |   |   |   |--- truncated branch of depth 5

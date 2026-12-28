@@ -1,0 +1,9 @@
+ref,subset,predictor,auc
+rule,all candidates,slack heuristic,0.8601776610264189
+rule,all candidates,decision tree,0.9724590409565748
+rule,est. slack ≥ 0 (still savable),slack heuristic,0.49209702672349986
+rule,est. slack ≥ 0 (still savable),decision tree,0.9004896202048355
+fifo,all candidates,slack heuristic,0.9260576419797791
+fifo,all candidates,decision tree,0.9926388832346154
+fifo,est. slack ≥ 0 (still savable),slack heuristic,0.7179901951156153
+fifo,est. slack ≥ 0 (still savable),decision tree,0.9720497011337714

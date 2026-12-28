@@ -1,0 +1,46 @@
+|--- est_slack_s <= 0.24
+|   |--- est_slack_s <= 0.00
+|   |   |--- remaining_s <= 0.35
+|   |   |   |--- est_slack_s <= 0.00
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_slack_s >  0.00
+|   |   |   |   |--- class: 1
+|   |   |--- remaining_s >  0.35
+|   |   |   |--- queue_len <= 34.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- queue_len >  34.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |--- est_slack_s >  0.00
+|   |   |--- est_drain_s <= 0.37
+|   |   |   |--- est_drain_s <= 0.19
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_drain_s >  0.19
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- est_drain_s >  0.37
+|   |   |   |--- est_drain_s <= 1.07
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_drain_s >  1.07
+|   |   |   |   |--- truncated branch of depth 5
+|--- est_slack_s >  0.24
+|   |--- queue_len <= 22.50
+|   |   |--- est_drain_s <= 1.08
+|   |   |   |--- est_slack_s <= 0.56
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_slack_s >  0.56
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- est_drain_s >  1.08
+|   |   |   |--- remaining_s <= 1.71
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- remaining_s >  1.71
+|   |   |   |   |--- truncated branch of depth 5
+|   |--- queue_len >  22.50
+|   |   |--- est_slack_s <= 3.02
+|   |   |   |--- est_drain_s <= 2.53
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- est_drain_s >  2.53
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- est_slack_s >  3.02
+|   |   |   |--- backlog_bytes <= 6986564.00
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- backlog_bytes >  6986564.00
+|   |   |   |   |--- truncated branch of depth 5

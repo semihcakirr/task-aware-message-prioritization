@@ -1,0 +1,34 @@
+{
+  "params": {
+    "reference": "fifo",
+    "urgency_scale_s": 1.0,
+    "w_aging": 0.1,
+    "w_crit": 2.0,
+    "w_risk": 1.0,
+    "w_urg": 1.0
+  },
+  "objective": 0.08034302400646814,
+  "rule_based_objective_same_seeds": 0.08060946375536648,
+  "grid": {
+    "reference": [
+      "rule",
+      "fifo"
+    ],
+    "w_risk": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "w_urg": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "w_aging": [
+      0.1,
+      0.25
+    ]
+  },
+  "tuned_on": "VAL_SEEDS"
+}
